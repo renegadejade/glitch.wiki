@@ -1,2 +1,2 @@
-##Characters
+## Characters
 `!character` aliases=`char|c`
