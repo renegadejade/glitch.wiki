@@ -12,7 +12,7 @@ Sets your character's name
 Sets a STAT or Skill to [level].
 
 ## Skills
-### Skill Check [skillcheck|sc]
-`!skillcheck [skill]
+### Skill Check `[skillcheck|sc]`
+`!skillcheck [skill]`
 
 Rolls 1D10 and adds it your STAT + Skill. Also handles critical rolls.
